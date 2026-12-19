@@ -1,9 +1,0 @@
-{
-  "version": "0.7.2",
-  "exe": "surumler/PoE2Yardimci.exe",
-  "zip": "surumler/PoE2Yardimci.zip",
-  "sha256": "b22bcbf789216df9c7a5c0fad44cbff5f913ae57d0124bfb605bde11958315c0",
-  "size": 21617152,
-  "date": "2026-12-19",
-  "notes": "- Pasif ağaç oyundaki gibi: GGG'nin resmi ağaç verisi ve resimleri, Ascendancy ortada.\n- Karakterim sayfasında Path of Building 2'den kod almanın resimli anlatımı.\n- Kur karşılaştırma: oranları sen yazarsın, otomatik kur yok.\n- Uygulama içinden güncelleme ve ağaç verisi güncelleme."
-}

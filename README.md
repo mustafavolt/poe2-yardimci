@@ -4,21 +4,16 @@ Path of Exile 2 için Windows masaüstü yardımcı uygulaması. Karakterini Pat
 
 ## İndir
 
-- Sadece program: [PoE2Yardimci.exe](https://github.com/mustafavolt/poe2-yardimci/raw/main/surumler/PoE2Yardimci.exe)
-- Program ve kısa kullanım notu: [PoE2Yardimci.zip](https://github.com/mustafavolt/poe2-yardimci/raw/main/surumler/PoE2Yardimci.zip)
-
-Kurulum gerekmez, exe'yi çift tıklayıp açarsın. Windows "bilinmeyen yayımcı" uyarısı verirse "Ek bilgi" ve "Yine de çalıştır" de.
-
-Şu anki sürüm ve değişiklikler: [surumler/latest.json](surumler/latest.json)
+[Releases (sürümler) sayfasından](https://github.com/mustafavolt/poe2-yardimci/releases/latest) en yeni sürümün `PoE2Yardimci.exe` dosyasını indir. Kurulum gerekmez, çift tıklayıp açarsın. Windows "bilinmeyen yayımcı" uyarısı verirse "Ek bilgi" ve "Yine de çalıştır" de.
 
 ## Güncelleme
 
-Program açılınca yeni sürüm var mı diye bu depoya bakar. Yeni sürüm varsa Ayarlar > Güncelleme'de "Güncelle" düğmesi çıkar. Sen basmadan hiçbir şey indirilmez; indirilen dosya doğrulanmadan kurulmaz. Karakterin, rehberlerin ve ayarların `%APPDATA%\PoE2Yardimci` klasöründe durur, güncellemede kaybolmaz.
+Program açılınca yeni sürüm var mı diye bu deponun Releases sayfasına bakar. Yeni sürüm varsa Ayarlar > Güncelleme'de "Güncelle" düğmesi çıkar. Sen basmadan hiçbir şey indirilmez; indirilen dosya doğrulanmadan kurulmaz. Karakterin, rehberlerin ve ayarların `%APPDATA%\PoE2Yardimci` klasöründe durur, güncellemede kaybolmaz.
 
 ## Güvenlik
 
 - Trade sitesine hiçbir istek göndermez. Trade düğmesi filtreli aramayı senin kendi tarayıcında açar.
 - Oyuna, oyun dosyalarına ve ekrana dokunmaz.
-- İnternetten sadece poe.ninja'nın herkese açık fiyatlarını, senin yapıştırdığın build linklerini ve bu depodaki sürüm bilgisini okur.
+- İnternetten sadece poe.ninja'nın herkese açık fiyatlarını, senin yapıştırdığın build linklerini ve bu deponun sürüm bilgisini okur.
 
 Grinding Gear Games ile bağlantılı değildir. Pasif ağaç verisi ve resimleri: Grinding Gear Games, [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export). Oyun verisi: Path of Building 2. Fiyat verisi: poe.ninja.
